@@ -566,7 +566,7 @@ DROP TRIGGER IF EXISTS "urunBirimFiyatDegistiginde" ON "products";
 
 ### Tarih ve Zaman Fonksiyonları
 
-https://www.postgresql.org/docs/11/functions-datetime.html
+[https://www.postgresql.org/docs/11/functions-datetime.html](https://www.postgresql.org/docs/current/functions-datetime.html)
 
 
 
