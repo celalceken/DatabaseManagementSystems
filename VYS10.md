@@ -163,14 +163,14 @@ LANGUAGE 'plpgsql' IMMUTABLE SECURITY DEFINER;
 SELECT "fonksiyonTanimlama"('Deneme', 2::SMALLINT, 10);
 ~~~
 
-
+<!-- 
 ## Dil Desteği Ekleme 
 
-<!--  
+ 
 * Linux
 * plperl diliyle program yazabilmek için plperl dil desteğini ekleme.
 * BilgisayarAdi@KullaniciAdi:~$ sudo apt-get install postgresql-plperl-9.6 
--->
+
 
 * Application Stack Builder uygulaması mevcutsa bu uygulama aracılığı ile de EDB Language Pack yüklenerek ek dil paketleri eklenebilir.
 
@@ -212,8 +212,8 @@ LANGUAGE "plperl";
 ~~~sql
 SELECT "kucukOlaniDondur"(12,6)
 ~~~
-
-## Fonksiyon Örneği 4 
+-->
+## Fonksiyon Örneği 3 
 
 * Bir SELECT sorgusunun sonuç kümesi içerisinde dolanımın nasıl yapılacağını gösteren fonksiyon örneği aşağıda gösterilmektedir.
 
@@ -243,7 +243,7 @@ SELECT  kayitDolanimi();
 ~~~
 
 
-## Fonksiyon Örneği 5 
+## Fonksiyon Örneği 4 
 
 * Tablo döndüren fonksiyon örneği aşağıdadır.
 
@@ -267,7 +267,7 @@ SELECT * FROM personelAra(1);
 ~~~
 
 
-## Fonksiyon Örneği 6 
+## Fonksiyon Örneği 5 
 
 * Fonksiyon içerisinden fonksiyon çağırma örneği aşağıdadır.
 
@@ -296,7 +296,7 @@ SELECT odemeToplami(2);
 ~~~
 
 
-## Fonksiyon Örneği 7
+## Fonksiyon Örneği 6
 
 * Argüman listesinde çıkış parametresi tanımlanan fonksiyon örneği aşağıdadır.
 
