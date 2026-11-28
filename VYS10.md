@@ -166,11 +166,11 @@ SELECT "fonksiyonTanimlama"('Deneme', 2::SMALLINT, 10);
 
 ## Dil Desteği Ekleme 
 
-
+/*
 * Linux
 * plperl diliyle program yazabilmek için plperl dil desteğini ekleme.
 * BilgisayarAdi@KullaniciAdi:~$ sudo apt-get install postgresql-plperl-9.6 
-
+*/
 
 * Application Stack Builder uygulaması mevcutsa bu uygulama aracılığı ile de EDB Language Pack yüklenerek ek dil paketleri eklenebilir.
 
