@@ -320,7 +320,7 @@ SELECT * FROM inch2cm(2);
 ## Saklı Yordam (Stored Procedure)
 
 * SELECT, INSERT, UPDATE, DELETE gibi DML komutlarının içerisinden çağrılamaz. 
-* return ile geriye değer döndürmezler.
+* return ile geriye değer döndürmezler (OUT ve INOUT parametreleri aracılığıyla çağıran tarafa değer döndürülebilir)
 * "call" ifadesi ile çağırılırlar. 
 * "commit"/"rollback" yapılabilir (fonksiyon atomiktir- başlama ve bitiş tek işlemdir. İçerisinde "commit" işlemi yapılamaz).
 
