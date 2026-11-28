@@ -712,7 +712,7 @@ SELECT JUSTIFY_INTERVAL(interval '1 mon -1 hour') -- 29 gün 23:00:00
 ~~~
 
 
-
+<!--
 > EXTRACT EPOCH
 
 * UNIX zaman damgasının başından (1.1.1970'den) belli bri ana kadar geçen süre (sn. cinsinden).
@@ -746,6 +746,7 @@ SELECT TO_TIMESTAMP(0); -- 1970-01-01 02:00:00+02
 SELECT TO_TIMESTAMP(1544503120.12); -- 2018-12-11 07:38:40.12+03
 ~~~
 
+-->
 
 > TO_CHAR
 
