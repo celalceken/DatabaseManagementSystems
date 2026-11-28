@@ -483,7 +483,7 @@ LANGUAGE "plpgsql";
 CREATE TRIGGER "urunBirimFiyatDegistiginde"
 BEFORE UPDATE ON "products"
 FOR EACH ROW
-EXECUTE PROCEDURE "urunDegisikligiTR1"();
+EXECUTE FUNCTION "urunDegisikligiTR1"();
 ~~~
 
 ~~~sql
@@ -518,7 +518,7 @@ LANGUAGE "plpgsql";
 CREATE TRIGGER "kayitKontrol"
 BEFORE INSERT OR UPDATE ON "customers"  -- veriyi eklemeden/değiştirmeden önce üzerinde işlem yap
 FOR EACH ROW
-EXECUTE PROCEDURE "kayitEkleTR1"();
+EXECUTE FUNCTION "kayitEkleTR1"();
 ~~~
 
 ~~~sql
